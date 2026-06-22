@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 ## PROBLEMA
 
 Muitas pessoas enfrentam dificuldades para controlar suas finanças pessoais devido à falta de organização e de ferramentas simples para acompanhar receitas e despesas. Como consequência, acabam gastando mais do que podem, têm dificuldade em economizar dinheiro e não conseguem planejar adequadamente seus objetivos financeiros.
@@ -84,3 +88,12 @@ Integração com carteiras digitais.
 Recursos avançados de inteligência artificial para recomendações financeiras.
 
 ---
+
+## REGRAS GERAIS
+
+- Valores financeiros devem aceitar apenas números positivos.
+- Datas devem ser obrigatórias em receitas, despesas e dívidas.
+- Todo cadastro deve ter mensagem de sucesso ou erro.
+- Toda ação destrutiva deve pedir confirmação.
+- O sistema não pode alterar dados sem ação explícita do usuário.
+- O layout deve funcionar em desktop, tablet e mobile.
